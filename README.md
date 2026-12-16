@@ -11,6 +11,7 @@ Live demo: https://markallen2804-web.github.io/support-helper/
 - Off-topic question: I’m not able to check the weather here. Please check a local weather service for your area
 
 ## What I noticed
-The AI answered the questions properly and also gave a proper reply
+The answers followed the 7-day refund rule and stayed polite.
+One limitation: the bot offers to pass requests to a human, but this demo has no handover set up, so nothing actually reaches anyone. In a real shop, I would add a contact form or ticket link.
  
 I used AI help to build this.
