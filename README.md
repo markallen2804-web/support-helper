@@ -1,7 +1,7 @@
 # Support Helper
 A small support chat demo built with TensorPass AI Connect.
 
-Live demo: [your link]
+Live demo: https://markallen2804-web.github.io/support-helper/
 
 ## What I tested
 - Refund question: Refunds are available within 7 days of purchase. Send your order number and purchase date, and I’ll pass your request to a human support agent.
